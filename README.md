@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ZentoCode/ZentoCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ZentoCode
 
-Here are some ideas to get you started:
+### BUILDING IDEAS INTO SOFTWARE.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Independent developer identity · Exploring technology · Creating digital experiences
+
+---
+
+**Welcome to ZentoCode.**
+
+A pseudonymous developer identity operated by an individual whose personal identity remains private.
+
+This is a space for experiments, engineering, creative development, and software projects.
+
+### WHAT I DO
+
+- Software Development
+- Artificial Intelligence
+- Web Technologies
+- Creative Engineering
+
+### PROJECTS
+
+More projects coming soon.
+
+### PHILOSOPHY
+
+*Build with curiosity. Engineer with purpose.*
+
+---
+
+</div>
